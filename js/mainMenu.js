@@ -11,17 +11,12 @@ function randomLetters(amount) {
     return result;
 }
 
-const nieuweSpelBtn = document.getElementById("nieuwe_spel_btn");
-const doorgaanBtn = document.getElementById("doorgaan_btn");
-const instellingenBtn = document.getElementById("instellingen_btn");
 
 const buttons = [
     {el: document.getElementById("nieuwe_spel_btn"), finalText: "Nieuwe spel"},
     {el: document.getElementById("doorgaan_btn"), finalText: "Doorgaan"},
     {el: document.getElementById("instellingen_btn"), finalText: "Instellingen"},
 ];
-
-
 
 for (let i = 0; i < buttons.length; i++) {
     const btn = buttons[i].el;
@@ -49,6 +44,51 @@ for (let i = 0; i < buttons.length; i++) {
             btn.classList.toggle("active");
         })
     }
+
+const nieuweSpelBtn = document.getElementById("nieuwe_spel_btn");
+const doorgaanBtn = document.getElementById("doorgaan_btn");
+const instellingenBtn = document.getElementById("instellingen_btn");
+
+const popUpName = document.getElementById("pop_up_name");
+popUpName.classList.add("hidden");
+
+const submitBtn = document.getElementById("submit_button");
+
+
+
+nieuweSpelBtn.addEventListener("click", function() {
+    popUpName.classList.remove("hidden") // Shows PopUp
+
+    const exitBtn = document.getElementById("exit_button");
+    
+    exitBtn.addEventListener("click", function() { // exit button
+        popUpName.classList.add("hidden")
+    })
+
+})
+
+const mainMenu = document.getElementById("main_menu");
+
+submitBtn.addEventListener("click", function() {// Надо еще отрисовать другую страницу  
+    const katsNameInput = document.getElementById("kats_name_input").value;
+
+    if (katsNameInput.length === 0) {
+        console.log("er is niets in het invoerveld ingevoerd")
+        alert("De naam kan niet leeg")
+    } else {
+        localStorage.setItem("katsName", katsNameInput);
+        mainMenu.classList.add("hidden");
+        popUpName.classList.add("hidden");
+    }
+})
+
+
+
+
+
+
+    
+
 
 
 
