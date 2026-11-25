@@ -1,0 +1,31 @@
+
+
+#pop_up_saves{
+    display: flex;
+    position: absolute;
+    background-color: rgba(136, 156, 160, 0.514);
+    width: 260px;
+    height: 360px;
+    flex-direction: column;
+    padding: 20px;
+    justify-content: center;
+    gap: 50px;
+}
+
+#pop_up_saves>button{
+    padding: 20px;
+    
+}
+
+#exit_button_saves{
+    border-radius: 50px;
+    border: none;
+}
+
+#exit_button_saves:hover{
+    opacity: 0.8;
+}
+
+#exit_button_saves:active{
+    opacity: 0.6;
+}

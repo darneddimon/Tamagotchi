@@ -27,7 +27,7 @@
     margin-bottom: 15px;
 }
 
-#exit_button{
+.exit_button{
     width: 30px;
     height: 30px;
     display: flex;

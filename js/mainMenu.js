@@ -46,7 +46,7 @@ for (let i = 0; i < buttons.length; i++) {
     }
 
 const nieuweSpelBtn = document.getElementById("nieuwe_spel_btn");
-const doorgaanBtn = document.getElementById("doorgaan_btn");
+
 const instellingenBtn = document.getElementById("instellingen_btn");
 
 const popUpName = document.getElementById("pop_up_name");
@@ -68,6 +68,19 @@ nieuweSpelBtn.addEventListener("click", function() {
 })
 
 const mainMenu = document.getElementById("main_menu");
+const exitBtnSaves = document.getElementById("exit_button_saves");
+const popUpSaves = document.getElementById("pop_up_saves");
+const doorgaanBtn = document.getElementById("doorgaan_btn");
+
+popUpSaves.classList.add("hidden")
+
+doorgaanBtn.addEventListener("click", function() {
+    popUpSaves.classList.remove("hidden")
+})
+
+exitBtnSaves.addEventListener("click", function() {
+    popUpSaves.classList.add("hidden")
+})
 
 submitBtn.addEventListener("click", function() {// Надо еще отрисовать другую страницу  
     const katsNameInput = document.getElementById("kats_name_input").value;
