@@ -11,10 +11,11 @@
     <script src="js/mainMenu.js" defer></script>
     <link rel="stylesheet" href="style/name_pop_up.css">
     <link rel="stylesheet" href="style/saves_pop_up.css">
-</head>
+    <link rel="stylesheet" href="style/spel_menu.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <script src="js/dropInNumbers.js" defer></script>
 <body>
     <div class="main_page">
-
         <div id="main_menu">
 
             <div class="top_place">
@@ -40,10 +41,68 @@
                 <button>Content 2</button>
                 <button>Content 3</button>
             </div>
+
         </div>
 
+    </div>    
+
+        <div id="game_menu">
+
+            <div class="game_header">
+
+                <div class="game_header_left">
+                    <p id="name">Gamer</p>
+                    <p id="age">Age: 100 </p>
+                </div>
+
+                <div class="game_header_right">
+                    <div class="coins_div">
+                        <img src="img/coin.png" alt="">
+                        <p id="coins_amount">150</p>
+                    </div>
+                    <img id="options" src="img/options.png" alt="options">
+                </div>
+            </div>
+
+            <div class="game_screen"> <!-- LATER-->
+                <img src="img/background_bedroom.jpg" alt="">
+            </div>
+
+            <div class="game_feelings">
+
+                <div id="feelings_food" class="feelings_">
+                    <img src="img/plateOfFood.png" alt="">
+                    <p id="food_percentage"></p>
+                </div>
+
+                <div id="feelings_sleep" class="feelings_">
+                    <img src="img/bed.png" alt="">
+                    <p id="sleep_percentage">100%</p>
+                </div>
+
+                <div id="feelings_hapiness" class="feelings_">
+                    <img src="img/spelen.png" alt="">
+                    <p id="hapiness_percentage">100%</p>
+                </div>
+
+                <div id="feelings_wc" class="feelings_">
+                    <img src="img/wc.png" alt="">
+                    <p id="wc_percentage">100%</p>
+                </div>
+
+            </div>
+
+            <div class="game_buttons">
+                <button id="kitchen">keuken</button>
+                <button id="inventary">inventaris</button>
+                <button id="laundry_room">waskamer</button>
+                <button id="bedroom">slaapkamer</button>
+                <button id="shop">winkel</button>
+            </div>
+
+        </div>
         
-    </div>
+    
 
     
 </body>

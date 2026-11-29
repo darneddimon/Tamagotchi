@@ -1,0 +1,212 @@
+*{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+/**{ outline: 1px solid rgba(255, 0, 0, 0.25); }*/
+
+body{
+    background-image: url("../img/background-img.webp");
+    background-size: cover;
+}
+
+
+#game_menu{
+    display: flex;
+    width: 600px;
+    height: auto;
+    align-self: center;
+    justify-self: center;
+    margin-top: 20px;
+    flex-direction: column;
+    gap: 10px;
+    
+}
+
+/* header */
+.game_header{
+    display: flex;
+    flex-direction: row;
+    width: 600px;
+    height: 70px;
+    justify-content: space-between;
+    align-items: center;
+}
+    /* left side */
+
+
+
+.game_header_left{
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    align-items: center;
+
+}
+
+
+#name{
+    font-family: serif;
+    font-weight: bold;
+    font-size: 40px;
+    color: rgb(7, 7, 70);
+}
+
+#age{
+    font-family: serif;
+    font-weight: bold;
+    font-size: 20px;
+    position: relative;
+    top: 5px;
+    color: rgb(7, 7, 70);
+}
+    /* right side */
+
+.game_header_right{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    flex-direction: row;
+}
+
+.coins_div{
+    color: white;
+    display: flex;
+    background-color: rgb(7, 7, 70);
+    align-items: center;
+    border-radius: 20px;
+    padding-right: 15px;
+    gap: 5px;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.coins_div>img{
+    width: 40px;
+}
+
+#options{
+    width: 50px;
+}
+
+/* screen */
+
+.game_screen{
+    display: flex;
+    width: 600px;
+    border: solid rgb(7, 7, 70) 2px;
+    border-radius: 20px;
+    align-items: center;
+    justify-content: center;
+    padding: 10px;
+}
+
+.game_screen>img{
+    width: 580px;
+    border-radius: 20px;
+}
+
+/* feelings */
+
+.game_feelings{
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    justify-content: center;
+    color: rgb(0, 0, 0);
+    font-weight: bold;
+    font-size: 25px;
+}
+
+.feelings_{
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    align-items: center;
+    
+    
+}
+
+.feelings_>img{
+    width: 50px;
+}
+
+
+/* buttons */
+
+.game_buttons{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.game_buttons>button{
+    width: 100px;
+    height: 75px;
+    border: none;
+    border-radius: 20px;
+    color: white;
+    font-weight: bold;
+    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.35);
+    font-size: 15px;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.game_buttons>button:hover{
+    position: relative;
+    transform: translateY(-8px);
+}
+
+
+
+#kitchen{
+    background: linear-gradient(180deg, #5ec2ff 0%, #1d86e6 60%, #1265b9 100%);
+    box-shadow: #0e4c89 0 10px;
+}
+
+#inventary{
+    background: linear-gradient(180deg, #12ea33 0%, #0b921f 60%, #075512 100%);
+    box-shadow: #06430e 0 10px;
+}
+
+#laundry_room{
+    background: linear-gradient(180deg, #28a957 0%, #25934d 60%, #1a6836 100%);
+    box-shadow: #134b28 0 10px;
+}
+
+#bedroom{
+    background: linear-gradient(#cea214 0%, #9e7d0f 60%, #735b0b 100%);
+    box-shadow: #4d3d07 0 10px;
+}
+
+#shop{
+    background: linear-gradient(#ce5319 0%, #943b12 60%, #78300f 100%);
+    box-shadow: #5a240b 0 10px;
+}
+
+#kitchen:active{
+    box-shadow: #0e4c89 0 5px;
+    transform: translateY(1px);
+}
+
+#inventary:active{
+    box-shadow: #06430e 0 5px;
+    transform: translateY(1px);
+}
+
+#laundry_room:active{
+    box-shadow: #134b28 0 5px;
+    transform: translateY(1px);
+}
+
+#bedroom:active{
+    box-shadow: #4d3d07 0 5px;
+    transform: translateY(1px);
+}
+
+#shop:active{
+    box-shadow: #5a240b 0 5px;
+    transform: translateY(1px);
+}

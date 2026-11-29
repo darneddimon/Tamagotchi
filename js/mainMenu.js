@@ -82,6 +82,9 @@ exitBtnSaves.addEventListener("click", function() {
     popUpSaves.classList.add("hidden")
 })
 
+const gameMenu = document.getElementById("game_menu");
+gameMenu.classList.add("hidden")
+
 submitBtn.addEventListener("click", function() {// Надо еще отрисовать другую страницу  
     const katsNameInput = document.getElementById("kats_name_input").value;
 
@@ -92,8 +95,11 @@ submitBtn.addEventListener("click", function() {// Надо еще отрисо�
         localStorage.setItem("katsName", katsNameInput);
         mainMenu.classList.add("hidden");
         popUpName.classList.add("hidden");
+        gameMenu.classList.remove("hidden")
     }
 })
+
+
 
 
 
