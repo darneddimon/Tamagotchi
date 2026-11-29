@@ -124,6 +124,7 @@ body{
     flex-direction: row;
     gap: 10px;
     align-items: center;
+    width: 122.5px;
     
     
 }
@@ -209,4 +210,20 @@ body{
 #shop:active{
     box-shadow: #5a240b 0 5px;
     transform: translateY(1px);
+}
+
+#food_percentage{
+    width: 62,5px;
+}
+
+#feelings_sleep{
+    width: 62,5px;
+}
+
+#feelings_hapiness{
+    width: 62,5px;
+}
+
+#feelings_wc{
+    width: 62,5px;
 }
