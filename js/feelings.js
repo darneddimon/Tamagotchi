@@ -3,15 +3,28 @@ const sleepFeelings = document.getElementById("sleep_percentage");
 const hapinessFeelings = document.getElementById("hapiness_percentage");
 const wcFeelings = document.getElementById("wc_percentage");
 
+let stats;
+let time = localStorage.getItem("date");
+time = Math.floor((Date.now() - time) / 1000);
 
-let stats = {
+if (localStorage.getItem("myStats") === null) {
+    stats = {
     food: 100,
     sleep: 100,
     hapiness: 100,
     wc: 100,
 };
+} else {
+    stats = localStorage.getItem("myStats");
+    stats = JSON.parse(stats);
+    stats["food"] = Math.floor(stats["food"] - (time / 60));
+    stats["sleep"] = Math.floor(stats["sleep"] - (time / 180));
+    stats["hapiness"] = Math.floor(stats["hapiness"] - (time / 120));
+    stats["wc"] = Math.floor(stats["wc"] - (time / 45));
+}
 
-function countDown(type, sec) {         //коректно
+
+function countDown(type, sec) {        
     setInterval(function() {
         if (stats[type] > 0) {
             stats[type]--;
@@ -36,18 +49,9 @@ function countDownInt() {
 
 countDownInt()
 
-
-
-
-
-
-
-
-
-
-
-
-
-
+window.addEventListener("pagehide", function() {
+    localStorage.setItem("myStats", JSON.stringify(stats));
+    localStorage.setItem("date", Number(new Date()));
+})
 
 
