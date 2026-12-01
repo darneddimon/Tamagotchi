@@ -1,26 +1,36 @@
 const foodFeelings = document.getElementById("food_percentage");
 const sleepFeelings = document.getElementById("sleep_percentage");
-const hapinessFeelings = document.getElementById("hapiness_percentage");
+const happinessFeelings = document.getElementById("hapiness_percentage");
 const wcFeelings = document.getElementById("wc_percentage");
 
 let stats;
 let time = localStorage.getItem("date");
 time = Math.floor((Date.now() - time) / 1000);
 
+const maxValue = 100;
+
 if (localStorage.getItem("myStats") === null) {
     stats = {
     food: 100,
     sleep: 100,
-    hapiness: 100,
+    happiness: 100,
     wc: 100,
 };
 } else {
     stats = localStorage.getItem("myStats");
     stats = JSON.parse(stats);
-    stats["food"] = Math.floor(stats["food"] - (time / 60));
-    stats["sleep"] = Math.floor(stats["sleep"] - (time / 180));
-    stats["hapiness"] = Math.floor(stats["hapiness"] - (time / 120));
+    stats["food"] = Math.floor(stats["food"] - (time / 0.1))
+    stats["sleep"] = Math.floor(stats["sleep"] - (time / 180))
+    stats["happiness"] = Math.floor(stats["happiness"] - (time / 120));
     stats["wc"] = Math.floor(stats["wc"] - (time / 45));
+    
+    console.log(stats)
+
+    for (const key of Object.keys(stats)) { //Выводит ключи ЗАПОМНИТЬ 
+        if (stats[key] < 0) {
+            stats[key] = 0;
+        }
+    }
 }
 
 
@@ -33,16 +43,18 @@ function countDown(type, sec) {
     }, 1000 * sec)
 };
 
+
+
 countDown("food", 60);
 countDown("sleep", 180);
-countDown("hapiness", 120);
+countDown("happiness", 120);
 countDown("wc", 45);
 
 function countDownInt() {
     setInterval(function() {
         foodFeelings.textContent = `${stats["food"]}%`
         sleepFeelings.textContent = `${stats["sleep"]}%`
-        hapinessFeelings.textContent = `${stats["hapiness"]}%`
+        happinessFeelings.textContent = `${stats["happiness"]}%`
         wcFeelings.textContent = `${stats["wc"]}%`
     }, 1000)
 }
