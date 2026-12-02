@@ -54,17 +54,12 @@ popUpName.classList.add("hidden");
 
 const submitBtn = document.getElementById("submit_button");
 
-
-
 nieuweSpelBtn.addEventListener("click", function() {
     popUpName.classList.remove("hidden") // Shows PopUp
-
     const exitBtn = document.getElementById("exit_button");
-    
-    exitBtn.addEventListener("click", function() { // exit button
+    exitBtn.addEventListener("click", function() { // exit button, hides PopUp
         popUpName.classList.add("hidden")
     })
-
 })
 
 const mainMenu = document.getElementById("main_menu");
@@ -72,43 +67,24 @@ const exitBtnSaves = document.getElementById("exit_button_saves");
 const popUpSaves = document.getElementById("pop_up_saves");
 const doorgaanBtn = document.getElementById("doorgaan_btn");
 
-popUpSaves.classList.add("hidden")
-
-doorgaanBtn.addEventListener("click", function() {
-    popUpSaves.classList.remove("hidden")
-})
-
-exitBtnSaves.addEventListener("click", function() {
-    popUpSaves.classList.add("hidden")
-})
-
 const gameMenu = document.getElementById("game_menu");
 gameMenu.classList.add("hidden")
 
-submitBtn.addEventListener("click", function() {// Надо еще отрисовать другую страницу  
+submitBtn.addEventListener("click", function() {
     const katsNameInput = document.getElementById("kats_name_input").value;
 
     if (katsNameInput.length === 0) {
         console.log("er is niets in het invoerveld ingevoerd")
         alert("De naam kan niet leeg")
     } else {
-        localStorage.setItem("katsName", katsNameInput);
         mainMenu.classList.add("hidden");
         popUpName.classList.add("hidden");
         gameMenu.classList.remove("hidden")
     }
 })
 
-
-
-
-
-
-
-
-    
-
-
-
-
+doorgaanBtn.addEventListener("click", function() {
+    mainMenu.classList.add("hidden");
+    gameMenu.classList.remove("hidden")
+})
 

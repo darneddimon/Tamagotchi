@@ -19,11 +19,11 @@ if (localStorage.getItem("myStats") === null) {
 } else {
     stats = localStorage.getItem("myStats");
     stats = JSON.parse(stats);
-    stats["food"] = Math.floor(stats["food"] - (time / 0.1))
+    stats["food"] = Math.floor(stats["food"] - (time / 60))
     stats["sleep"] = Math.floor(stats["sleep"] - (time / 180))
     stats["happiness"] = Math.floor(stats["happiness"] - (time / 120));
     stats["wc"] = Math.floor(stats["wc"] - (time / 45));
-    
+
     console.log(stats)
 
     for (const key of Object.keys(stats)) { //Выводит ключи ЗАПОМНИТЬ 
@@ -33,7 +33,6 @@ if (localStorage.getItem("myStats") === null) {
     }
 }
 
-
 function countDown(type, sec) {        
     setInterval(function() {
         if (stats[type] > 0) {
@@ -42,8 +41,6 @@ function countDown(type, sec) {
         }
     }, 1000 * sec)
 };
-
-
 
 countDown("food", 60);
 countDown("sleep", 180);
