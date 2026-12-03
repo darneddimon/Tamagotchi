@@ -9,6 +9,9 @@ time = Math.floor((Date.now() - time) / 1000);
 
 const maxValue = 100;
 
+
+
+
 if (localStorage.getItem("myStats") === null) {
     stats = {
     food: 100,

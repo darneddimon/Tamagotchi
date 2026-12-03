@@ -81,7 +81,14 @@ submitBtn.addEventListener("click", function() {
         popUpName.classList.add("hidden");
         gameMenu.classList.remove("hidden")
     }
-})
+
+    stats = {
+        food: 100,
+        sleep: 100,
+        happiness: 100,
+        wc: 100,
+    };
+});
 
 doorgaanBtn.addEventListener("click", function() {
     mainMenu.classList.add("hidden");
