@@ -73,7 +73,7 @@ body{
 .coins_div{
     color: white;
     display: flex;
-    background-color: rgb(7, 7, 70);
+    background-color: rgb(34, 34, 67);
     align-items: center;
     border-radius: 20px;
     padding-right: 15px;
@@ -152,7 +152,7 @@ body{
     font-weight: bold;
     text-shadow: 0 1px 2px rgba(0, 0, 0, 0.35);
     font-size: 15px;
-    transition: transform 0.3s, box-shadow 0.3s;
+    transition: transform 0.2s, box-shadow 0.2s;
 }
 
 .game_buttons>button:hover{
@@ -167,7 +167,7 @@ body{
     box-shadow: #0e4c89 0 10px;
 }
 
-#inventary{
+#inventory{
     background: linear-gradient(180deg, #12ea33 0%, #0b921f 60%, #075512 100%);
     box-shadow: #06430e 0 10px;
 }
@@ -192,7 +192,7 @@ body{
     transform: translateY(1px);
 }
 
-#inventary:active{
+#inventory:active{
     box-shadow: #06430e 0 5px;
     transform: translateY(1px);
 }

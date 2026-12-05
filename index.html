@@ -15,6 +15,9 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <script src="js/feelings.js" defer></script>
     <script src="js/nameAgeStorage.js" defer></script>
+    <link rel="stylesheet" href="style/inventory.css">
+    <script src="js/inventory.js" defer></script>
+    
 <body>
     <div class="main_page">
         <div id="main_menu">
@@ -90,16 +93,46 @@
 
             <div class="game_buttons">
                 <button id="kitchen">keuken</button>
-                <button id="inventary">inventaris</button>
+                <button id="inventory">inventaris</button>
                 <button id="laundry_room">waskamer</button>
                 <button id="bedroom">slaapkamer</button>
                 <button id="shop">winkel</button>
             </div>
 
+            <div id="inventory_div" class="hidden">
+                <button id="inventory_close_button">X</button>
+
+                <div class="inventory_items">
+                        
+                    <div class="item" id="gameIcon">
+                        <img src="img/game-icon.png" alt="">
+                    </div>
+                    <!-- 
+                    <div class="item">
+                        <img src="#" alt="">
+                    </div>
+
+                    <div class="item">
+                        <img src="#" alt="">
+                    </div>
+
+                    <div class="item">
+                        <img src="#" alt="">
+                    </div>
+
+                    <div class="item">
+                        <img src="#" alt="">
+                    </div>
+                    -->
+                </div>
+            </div>
+
         </div>
         
-    
+    <!--
+                
 
-    
+            -->
 </body>
 </html>
+
