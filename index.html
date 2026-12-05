@@ -17,6 +17,9 @@
     <script src="js/nameAgeStorage.js" defer></script>
     <link rel="stylesheet" href="style/inventory.css">
     <script src="js/inventory.js" defer></script>
+    <script src="js/laundryRoom.js" defer></script>
+    <script src="js/bedRoom.js" defer></script>
+    <script src="js/kitchen.js" defer></script>
     
 <body>
     <div class="main_page">
@@ -64,7 +67,7 @@
 
             <div class="game_screen">
 
-                <img src="img/background_bedroom.jpg" alt="">
+                <img id="background_img_screen" src="img/background_bedroom.jpg" alt="">
             </div>
 
             <div class="game_feelings">
@@ -92,11 +95,11 @@
             </div>
 
             <div class="game_buttons">
-                <button id="kitchen">keuken</button>
-                <button id="inventory">inventaris</button>
-                <button id="laundry_room">waskamer</button>
                 <button id="bedroom">slaapkamer</button>
+                <button id="kitchen">keuken</button>
+                <button id="laundry_room">waskamer</button>
                 <button id="shop">winkel</button>
+                <button id="inventory">inventaris</button>
             </div>
 
             <div id="inventory_div" class="hidden">
@@ -125,6 +128,10 @@
                     </div>
                     -->
                 </div>
+            </div>
+
+            <div id="shop_div">
+                
             </div>
 
         </div>

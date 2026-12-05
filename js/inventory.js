@@ -10,9 +10,5 @@ inventoryCloseBtn.addEventListener("click", function() {
     inventoryDiv.classList.toggle("hidden")
 });
 
-
-
-
-
 const gameIcon = document.getElementById("gameIcon");
 console.log(gameIcon);
