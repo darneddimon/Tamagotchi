@@ -20,6 +20,10 @@
     <script src="js/laundryRoom.js" defer></script>
     <script src="js/bedRoom.js" defer></script>
     <script src="js/kitchen.js" defer></script>
+    <link rel="stylesheet" href="style/shop.css">
+    <script src="js/shop.js" defer></script>
+    <script src="js/miniGame.js" defer></script>
+    <link rel="stylesheet" href="style/mini_game.css">
     
 <body>
     <div class="main_page">
@@ -103,7 +107,7 @@
             </div>
 
             <div id="inventory_div" class="hidden">
-                <button id="inventory_close_button">X</button>
+                <button class="inventory_close_button" id="inventory_close_button">X</button>
 
                 <div class="inventory_items">
                         
@@ -130,10 +134,71 @@
                 </div>
             </div>
 
-            <div id="shop_div">
+            <div id="shop_div" class="hidden">
+                <button class="inventory_close_button" id="inventory_close_button_shop">X</button>
+            </div>
+
+        </div>
+
+        <div id="mini_game_div" class="hidden">
+            <div class="header_mini_game">
+
+                <div class="score_div">
+                    <img src="img/coin.png" alt="coin">
+                    <p>SCORE: 0</p>
+                </div>
+
+                <div class="multyplier">
+                    <p>Multyplier</p>
+                    <div class="progress_bar">2x</div>
+                </div>
+                
+                <p id="cheering_up_text">HARDER!</p>
+
+                <button id="exit_button_mini_game">
+                    <div id="line_exit_button"></div>
+                    <div id="line_exit_button1"></div>
+                </button>   
                 
             </div>
 
+            <div class="game_field" id="game_field">
+                <div class="hole">
+                    <img src="img/earth_hole.png" alt="hole">
+                </div>
+
+                <div class="hole">
+                    <img src="img/earth_hole.png" alt="hole">
+                </div>
+
+                <div class="hole">
+                    <img src="img/earth_hole.png" alt="hole">
+                </div>
+
+                <div class="hole">
+                    <img src="img/earth_hole.png" alt="hole">
+                </div>
+
+                <div class="hole">
+                    <img src="img/earth_hole.png" alt="hole">
+                </div>
+
+                <div class="hole">
+                    <img src="img/earth_hole.png" alt="hole">
+                </div>
+
+                <div class="hole">
+                    <img src="img/earth_hole.png" alt="hole">
+                </div>
+
+                <div class="hole">
+                    <img src="img/earth_hole.png" alt="hole">
+                </div>
+
+                <div class="hole">
+                    <img src="img/earth_hole.png" alt="hole">
+                </div>
+            </div>
         </div>
         
     <!--
