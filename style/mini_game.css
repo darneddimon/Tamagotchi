@@ -28,28 +28,12 @@
     text-shadow: 0px 0px 5px black;
 }
 
-.multyplier{
-    color: white;
-    text-align: center;
-    font-size: 30px;
-    text-shadow: 0px 0px 5px black;
-    display: flex;
-    flex-direction: column;
-    gap: 5px;
+.heart>img{
+    width: 100px;
+    height: 100px;
 }
 
-.progress_bar{
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    width: 350px;
-    height: 35px;
-    border: solid black 2px;
-    background-color: orange;
-    color: white;
-    font-size: 20px;
-    border-radius: 50px;
-}
+
 
 #exit_button_mini_game{
     position: absolute;
@@ -104,6 +88,7 @@
 
 .game_field>.hole>img{
     width: 200px;
+    -webkit-user-drag: none;
     height: 200px;
 }
 
@@ -111,6 +96,7 @@
     position: relative;
     width: 200px;
     height: 200px;
+    
 }
 
 .bomb,
@@ -121,6 +107,7 @@
     width: 200px;
     height: 200px; 
     left: 0;
+    -webkit-user-drag: none;
 }
 
 .bomb{
@@ -140,7 +127,6 @@
     position: absolute;
     z-index: 999;
     background: linear-gradient(90deg, #fbf595 0%, #94bff0 100%);
-    border: 3px solid #dac195;
     border-radius: 30px;
     border: 2px solid rgba(255, 255, 255, 0.85);
     box-shadow: 0 12px 32px rgba(30, 41, 59, 0.18);
@@ -191,4 +177,8 @@
 
 #hard_button:active{
     opacity: 0.8;
+}
+
+.hidden{
+    display: none !important;
 }

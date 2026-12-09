@@ -36,6 +36,8 @@ if (localStorage.getItem("myStats") === null) {
     }
 }
 
+console.log(stats["food"])
+
 function countDown(type, sec) {        
     setInterval(function() {
         if (stats[type] > 0) {
@@ -65,5 +67,4 @@ window.addEventListener("pagehide", function() {
     localStorage.setItem("myStats", JSON.stringify(stats));
     localStorage.setItem("date", Number(new Date()));
 })
-
 
