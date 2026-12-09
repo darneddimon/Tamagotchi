@@ -3,16 +3,33 @@ const gameDiv = document.getElementById("gameIcon");
 const miniGameDiv = document.getElementById("mini_game_div");
 const exitBtnMiniGame = document.getElementById("exit_button_mini_game");
 
+const difficultyDiv = document.querySelector(".difficulty_selection");
+
 gameDiv.addEventListener("click", function() {
     gameMenu.classList.add("hidden")
     miniGameDiv.classList.remove("hidden")
-    miniGame()
+    //miniGame()
 })
+
+
+const difficultyButtons = {
+    easy: document.getElementById("easy_button"),
+    medium: document.getElementById("medium_button"),
+    hard: document.getElementById("hard_button"),
+};
+
+for(const values of Object.values(difficultyButtons)) {
+    values.addEventListener("click", function() {
+        difficultyDiv.classList.add("hidden")
+        console.log(values.textContent)
+    })
+}
 
 exitBtnMiniGame.addEventListener("click", function() {
     gameMenu.classList.remove("hidden")
     miniGameDiv.classList.add("hidden")
 })
+
 
 const holes = document.getElementById("game_field");
 let items = [...holes.children]; // ... перебирают детей, массив автоматом ставит ключи по индексу
@@ -42,7 +59,7 @@ function miniGame() {
         const hole = Math.floor(Math.random() * items.length);
 
         function percentageBomb(percentage) {
-            if(random(100) >= percentage) { // 80%
+            if(random(100) >= percentage) {
                 //Mouse
                 return "imgMouse";
             } else {

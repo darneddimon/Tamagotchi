@@ -126,3 +126,69 @@
 .bomb{
     bottom: 18px;
 }
+
+.difficulty_selection{
+    display: flex;
+    flex-direction: column;
+    width: 400px;
+    height: 300px;
+    gap: 10px;
+    justify-self: center;
+    top: 200px;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    z-index: 999;
+    background: linear-gradient(90deg, #fbf595 0%, #94bff0 100%);
+    border: 3px solid #dac195;
+    border-radius: 30px;
+    border: 2px solid rgba(255, 255, 255, 0.85);
+    box-shadow: 0 12px 32px rgba(30, 41, 59, 0.18);
+}
+
+.difficulty_button{
+    border: none;
+    width: 300px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    border-radius: 20px;
+    color: rgba(255, 255, 255, 0.816);
+}
+
+#easy_button{
+    background: linear-gradient(135deg, #439269 0%, #40946b 50%, #38885f 100%);
+}
+
+#easy_button:hover{
+    opacity: 0.9;
+}
+
+#easy_button:active{
+    opacity: 0.8;
+}
+
+#medium_button{
+    background: linear-gradient(135deg, #684d23 0%, #846539 50%, #916127 100%);
+}
+
+#medium_button:hover{
+    opacity: 0.9;
+}
+
+#medium_button:active{
+    opacity: 0.8;
+}
+
+#hard_button{
+    background: linear-gradient(135deg, #844149 0%, #8f313e 50%, #891625 100%);
+}
+
+#hard_button:hover{
+    opacity: 0.9;
+}
+
+#hard_button:active{
+    opacity: 0.8;
+}
